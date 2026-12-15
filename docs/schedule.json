@@ -1,7 +1,7 @@
 {
   "name": "Alcorn County Varsity Sports",
   "timezone": "America/Chicago",
-  "lastChecked": "2026-12-15T17:22:13.466Z",
+  "lastChecked": "2026-12-15T18:27:53.264Z",
   "lastCompleteUpdate": "2026-12-09T17:21:29.066Z",
   "schools": [
     {
@@ -13055,7 +13055,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/baseball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 20
     },
     {
@@ -13067,8 +13067,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Golf:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13080,8 +13080,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13093,8 +13093,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Golf:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13107,7 +13107,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/softball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 25
     },
     {
@@ -13119,8 +13119,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13133,7 +13133,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/basketball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 16
     },
     {
@@ -13145,8 +13145,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 5
     },
     {
@@ -13159,7 +13159,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/winter/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 10
     },
     {
@@ -13172,7 +13172,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/basketball/girls/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 16
     },
     {
@@ -13184,8 +13184,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/girls/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 5
     },
     {
@@ -13198,7 +13198,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/girls/winter/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 10
     },
     {
@@ -13210,8 +13210,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13224,7 +13224,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/football/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13236,8 +13236,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13250,7 +13250,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/soccer/schedule/",
       "note": "No schedule published on MaxPreps",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13262,8 +13262,8 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13276,7 +13276,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/volleyball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13289,7 +13289,7 @@
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/baseball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 26
     },
     {
@@ -13301,8 +13301,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Bowling:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/spring/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 4
     },
     {
@@ -13314,8 +13314,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13327,8 +13327,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Bowling:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/girls/spring/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 4
     },
     {
@@ -13340,8 +13340,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Golf:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/golf/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13354,7 +13354,7 @@
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/softball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 18
     },
     {
@@ -13366,8 +13366,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13380,7 +13380,7 @@
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/basketball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 10
     },
     {
@@ -13392,8 +13392,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/winter/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13406,7 +13406,7 @@
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/basketball/girls/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 13
     },
     {
@@ -13418,8 +13418,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/girls/winter/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13431,8 +13431,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13445,7 +13445,7 @@
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/football/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13457,8 +13457,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13470,8 +13470,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/cross-country/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13483,8 +13483,8 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13497,7 +13497,7 @@
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/volleyball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13510,7 +13510,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/baseball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 19
     },
     {
@@ -13522,8 +13522,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13535,8 +13535,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Weight Lifting:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/weight-lifting/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13549,7 +13549,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/softball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 17
     },
     {
@@ -13561,8 +13561,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13575,7 +13575,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/basketball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 13
     },
     {
@@ -13587,8 +13587,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/bowling/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 8
     },
     {
@@ -13601,7 +13601,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/basketball/girls/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 14
     },
     {
@@ -13613,8 +13613,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/bowling/girls/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 8
     },
     {
@@ -13626,8 +13626,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13640,7 +13640,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/football/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13652,8 +13652,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13665,8 +13665,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/cross-country/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13678,8 +13678,8 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13692,7 +13692,7 @@
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/volleyball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13705,7 +13705,7 @@
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/baseball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 27
     },
     {
@@ -13717,8 +13717,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13731,7 +13731,7 @@
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/softball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 18
     },
     {
@@ -13743,8 +13743,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13756,8 +13756,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Weight Lifting:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/weight-lifting/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13770,7 +13770,7 @@
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/basketball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 13
     },
     {
@@ -13782,8 +13782,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/bowling/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 5
     },
     {
@@ -13796,7 +13796,7 @@
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/soccer/winter/schedule/",
       "note": "No schedule published on MaxPreps",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13809,7 +13809,7 @@
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/basketball/girls/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 13
     },
     {
@@ -13821,8 +13821,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/bowling/girls/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 5
     },
     {
@@ -13834,8 +13834,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13848,7 +13848,7 @@
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/football/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13860,8 +13860,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13873,8 +13873,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/cross-country/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13886,8 +13886,8 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-15T16:25:59.251Z",
-      "error": "Source returned HTTP 404",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
+      "error": null,
       "upcoming": 0
     },
     {
@@ -13900,7 +13900,7 @@
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/volleyball/schedule/",
       "note": "",
       "lastSuccess": "2026-12-09T17:21:29.066Z",
-      "error": "Source returned HTTP 404",
+      "error": "Schedule format unavailable; previous events retained",
       "upcoming": 0
     },
     {
@@ -13913,7 +13913,7 @@
       "provider": "MileSplit",
       "key": "milesplit:7669:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/7669/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -13928,7 +13928,7 @@
       "provider": "MileSplit",
       "key": "milesplit:7669:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/7669/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -13943,7 +13943,7 @@
       "provider": "MileSplit",
       "key": "milesplit:7669:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/7669/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -13958,7 +13958,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8518:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8518/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -13973,7 +13973,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8518:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8518/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -13988,7 +13988,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8518:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8518/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -14003,7 +14003,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8517:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8517/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -14018,7 +14018,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8517:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8517/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -14033,7 +14033,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8517:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8517/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -14048,7 +14048,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8516:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8516/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -14063,7 +14063,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8516:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8516/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -14078,16 +14078,40 @@
       "provider": "MileSplit",
       "key": "milesplit:8516:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8516/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-15T17:22:13.466Z",
+      "lastSuccess": "2026-12-15T18:27:53.264Z",
       "error": null,
       "note": "",
       "upcoming": 2
     }
   ],
   "issues": [
-    "Corinth: Source returned HTTP 404",
-    "Kossuth: Source returned HTTP 404",
-    "Biggersville: Source returned HTTP 404",
-    "Alcorn Central: Source returned HTTP 404"
+    "Corinth Boys Baseball: Schedule format unavailable; previous events retained",
+    "Corinth Girls Softball: Schedule format unavailable; previous events retained",
+    "Corinth Boys Basketball: Schedule format unavailable; previous events retained",
+    "Corinth Boys Soccer: Schedule format unavailable; previous events retained",
+    "Corinth Girls Basketball: Schedule format unavailable; previous events retained",
+    "Corinth Girls Soccer: Schedule format unavailable; previous events retained",
+    "Corinth Boys Football: Schedule format unavailable; previous events retained",
+    "Corinth Boys Soccer: Schedule format unavailable; previous events retained",
+    "Corinth Girls Volleyball: Schedule format unavailable; previous events retained",
+    "Kossuth Boys Baseball: Schedule format unavailable; previous events retained",
+    "Kossuth Girls Softball: Schedule format unavailable; previous events retained",
+    "Kossuth Boys Basketball: Schedule format unavailable; previous events retained",
+    "Kossuth Girls Basketball: Schedule format unavailable; previous events retained",
+    "Kossuth Boys Football: Schedule format unavailable; previous events retained",
+    "Kossuth Girls Volleyball: Schedule format unavailable; previous events retained",
+    "Biggersville Boys Baseball: Schedule format unavailable; previous events retained",
+    "Biggersville Girls Softball: Schedule format unavailable; previous events retained",
+    "Biggersville Boys Basketball: Schedule format unavailable; previous events retained",
+    "Biggersville Girls Basketball: Schedule format unavailable; previous events retained",
+    "Biggersville Boys Football: Schedule format unavailable; previous events retained",
+    "Biggersville Girls Volleyball: Schedule format unavailable; previous events retained",
+    "Alcorn Central Boys Baseball: Schedule format unavailable; previous events retained",
+    "Alcorn Central Girls Softball: Schedule format unavailable; previous events retained",
+    "Alcorn Central Boys Basketball: Schedule format unavailable; previous events retained",
+    "Alcorn Central Boys Soccer: Schedule format unavailable; previous events retained",
+    "Alcorn Central Girls Basketball: Schedule format unavailable; previous events retained",
+    "Alcorn Central Boys Football: Schedule format unavailable; previous events retained",
+    "Alcorn Central Girls Volleyball: Schedule format unavailable; previous events retained"
   ]
 }
