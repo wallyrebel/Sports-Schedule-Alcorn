@@ -1,7 +1,7 @@
 {
   "name": "Alcorn County Varsity Sports",
   "timezone": "America/Chicago",
-  "lastChecked": "2026-12-24T05:20:10.148Z",
+  "lastChecked": "2026-12-24T06:28:04.865Z",
   "lastCompleteUpdate": "2026-12-09T17:21:29.066Z",
   "schools": [
     {
@@ -34,174 +34,6 @@
     }
   ],
   "events": [
-    {
-      "id": "bowling-4180510335e6cdaaa6137148",
-      "contestId": "57193ecf-975e-4d63-a760-0fc49025d0e4",
-      "date": "2026-12-09",
-      "time": null,
-      "updated": "",
-      "sport": "Bowling",
-      "gender": "Girls",
-      "level": "Varsity",
-      "title": "Biggersville bowling meet (opponent unconfirmed)",
-      "participants": [
-        {
-          "id": "biggersville",
-          "name": "Biggersville",
-          "mascot": ""
-        }
-      ],
-      "location": "Biggersville High School",
-      "status": "scheduled",
-      "sourceUrl": "https://www.maxpreps.com/ms/corinth/biggersville-lions/bowling/girls/winter/schedule/",
-      "sourceKeys": [
-        "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Bowling:Winter:26-27"
-      ],
-      "schools": [
-        "Biggersville"
-      ],
-      "matchupHint": "kossuth aggies|3:30p",
-      "sequence": 0
-    },
-    {
-      "id": "bowling-3aa85b2626a991787576eaf6",
-      "contestId": "dde2eb92-7fc2-4fcd-b305-ea888b4efb22",
-      "date": "2026-12-09",
-      "time": null,
-      "updated": "",
-      "sport": "Bowling",
-      "gender": "Boys",
-      "level": "Varsity",
-      "title": "Biggersville vs. Kossuth",
-      "participants": [
-        {
-          "id": "kossuth",
-          "name": "Kossuth",
-          "mascot": ""
-        },
-        {
-          "id": "biggersville",
-          "name": "Biggersville",
-          "mascot": ""
-        }
-      ],
-      "location": "Biggersville High School",
-      "status": "scheduled",
-      "sourceUrl": "https://www.maxpreps.com/ms/corinth/biggersville-lions/bowling/winter/schedule/",
-      "sourceKeys": [
-        "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Bowling:Spring:26-27",
-        "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Bowling:Winter:26-27"
-      ],
-      "schools": [
-        "Kossuth",
-        "Biggersville"
-      ],
-      "matchupHint": "|3:30p",
-      "sequence": 0
-    },
-    {
-      "id": "bowling-e4a094f15f13f4d2c51dc252",
-      "contestId": "87a07685-30e7-411b-8dcf-add0e42e2b38",
-      "date": "2026-12-09",
-      "time": null,
-      "updated": "",
-      "sport": "Bowling",
-      "gender": "Boys",
-      "level": "Varsity",
-      "title": "Corinth vs. Mantachie",
-      "participants": [
-        {
-          "id": "corinth",
-          "name": "Corinth",
-          "mascot": ""
-        },
-        {
-          "id": "mantachie",
-          "name": "Mantachie",
-          "mascot": ""
-        }
-      ],
-      "location": "Corinth High School",
-      "status": "scheduled",
-      "sourceUrl": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/winter/schedule/",
-      "sourceKeys": [
-        "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Bowling:Winter:26-27"
-      ],
-      "schools": [
-        "Corinth"
-      ],
-      "matchupHint": "|3:30p",
-      "sequence": 0
-    },
-    {
-      "id": "bowling-81df00250f5bdf2b6a92abdb",
-      "contestId": "c5be73c7-2793-4357-9afb-0cefbf9f9976",
-      "date": "2026-12-09",
-      "time": null,
-      "updated": "",
-      "sport": "Bowling",
-      "gender": "Girls",
-      "level": "Varsity",
-      "title": "Corinth vs. Mantachie",
-      "participants": [
-        {
-          "id": "corinth",
-          "name": "Corinth",
-          "mascot": ""
-        },
-        {
-          "id": "mantachie",
-          "name": "Mantachie",
-          "mascot": ""
-        }
-      ],
-      "location": "Corinth High School",
-      "status": "scheduled",
-      "sourceUrl": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/girls/winter/schedule/",
-      "sourceKeys": [
-        "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Bowling:Winter:26-27"
-      ],
-      "schools": [
-        "Corinth"
-      ],
-      "matchupHint": "|3:30p",
-      "sequence": 0
-    },
-    {
-      "id": "bowling-8b23b5831240407ee2ed83dd",
-      "contestId": "fe25aa88-2c2c-4617-a364-ef6bbded3d4d",
-      "date": "2026-12-09",
-      "time": null,
-      "updated": "",
-      "sport": "Bowling",
-      "gender": "Girls",
-      "level": "Varsity",
-      "title": "Kossuth vs. Biggersville",
-      "participants": [
-        {
-          "id": "kossuth",
-          "name": "Kossuth",
-          "mascot": ""
-        },
-        {
-          "id": "biggersville",
-          "name": "Biggersville",
-          "mascot": ""
-        }
-      ],
-      "location": "Location TBD",
-      "status": "scheduled",
-      "sourceUrl": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/girls/spring/schedule/",
-      "sourceKeys": [
-        "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Bowling:Spring:26-27"
-      ],
-      "schools": [
-        "Kossuth",
-        "Biggersville"
-      ],
-      "matchupHint": "|3:30p",
-      "sequence": 0
-    },
     {
       "id": "Girls:Soccer:5e063426-f100-4018-bd70-1c060adcdc49",
       "contestId": "5e063426-f100-4018-bd70-1c060adcdc49",
@@ -11510,7 +11342,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Golf:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11523,7 +11355,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11536,7 +11368,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Golf:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11562,7 +11394,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11588,7 +11420,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 5
     },
@@ -11627,7 +11459,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/bowling/girls/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 5
     },
@@ -11653,7 +11485,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11679,7 +11511,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11705,7 +11537,7 @@
       "key": "1fa76ee8-530b-4bda-bab6-81b2f4d2a0aa:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/corinth-warriors/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11744,7 +11576,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Bowling:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/spring/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 3
     },
@@ -11757,7 +11589,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11770,7 +11602,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Bowling:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/girls/spring/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 3
     },
@@ -11783,7 +11615,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Golf:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/golf/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11809,7 +11641,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11835,7 +11667,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/winter/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11861,7 +11693,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/bowling/girls/winter/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11874,7 +11706,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11900,7 +11732,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11913,7 +11745,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/cross-country/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11926,7 +11758,7 @@
       "key": "d0fd53e0-3bdd-4062-9626-a62e4ea854d4:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/kossuth/kossuth-aggies/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11965,7 +11797,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -11978,7 +11810,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Weight Lifting:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/weight-lifting/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12004,7 +11836,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12030,7 +11862,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/bowling/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 7
     },
@@ -12056,7 +11888,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/bowling/girls/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 7
     },
@@ -12069,7 +11901,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12095,7 +11927,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12108,7 +11940,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/cross-country/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12121,7 +11953,7 @@
       "key": "517d1cbd-cc8f-47b1-b89d-84fe62aef16d:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/corinth/biggersville-lions/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12160,7 +11992,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/tennis/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12186,7 +12018,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Tennis:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/tennis/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12199,7 +12031,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Weight Lifting:Spring:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/weight-lifting/girls/spring/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12225,7 +12057,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/bowling/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 4
     },
@@ -12264,7 +12096,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Bowling:Winter:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/bowling/girls/winter/schedule/",
       "note": "MaxPreps bowling schedule. Confirm local start times with the school.",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 4
     },
@@ -12277,7 +12109,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/cross-country/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12303,7 +12135,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Boys:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/golf/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12316,7 +12148,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Cross Country:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/cross-country/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12329,7 +12161,7 @@
       "key": "c8cbbea0-c3c0-4ee1-a042-3d74c72e5c89:Girls:Golf:Fall:26-27",
       "url": "https://www.maxpreps.com/ms/glen/alcorn-central-golden-bears/golf/girls/schedule/",
       "note": "No schedule published on MaxPreps",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "upcoming": 0
     },
@@ -12356,7 +12188,7 @@
       "provider": "MileSplit",
       "key": "milesplit:7669:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/7669/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -12371,7 +12203,7 @@
       "provider": "MileSplit",
       "key": "milesplit:7669:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/7669/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -12386,7 +12218,7 @@
       "provider": "MileSplit",
       "key": "milesplit:7669:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/7669/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -12401,7 +12233,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8518:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8518/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -12416,7 +12248,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8518:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8518/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -12431,7 +12263,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8518:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8518/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -12446,7 +12278,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8517:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8517/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -12461,7 +12293,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8517:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8517/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -12476,7 +12308,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8517:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8517/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "No varsity meets published on MileSplit",
       "upcoming": 0
@@ -12491,7 +12323,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8516:cc:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8516/schedules?season=cc&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -12506,7 +12338,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8516:indoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8516/schedules?season=indoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "",
       "upcoming": 0
@@ -12521,7 +12353,7 @@
       "provider": "MileSplit",
       "key": "milesplit:8516:outdoor:2026",
       "url": "https://ms.milesplit.com/api/v1/teams/8516/schedules?season=outdoor&year=2026",
-      "lastSuccess": "2026-12-24T05:20:10.148Z",
+      "lastSuccess": "2026-12-24T06:28:04.865Z",
       "error": null,
       "note": "",
       "upcoming": 2
